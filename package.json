@@ -1,0 +1,1 @@
+{"name":"minas-math-adventure","private":true,"version":"1.0.0","type":"module","scripts":{"start":"python -m http.server 4173","test":"node scripts/self-test.mjs"}}

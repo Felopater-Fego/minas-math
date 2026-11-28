@@ -1,0 +1,12 @@
+   {
+     "id": "guide",
+     "displayName": { "en": "Felo", "ar": "فيلو" },
+     "images": {
+       "main": "assets/characters/guide/main.png",
+       "happy": "assets/characters/guide/happy.png",
+       "thinking": "assets/characters/guide/thinking.png",
+       "celebrate": "assets/characters/guide/celebrate.png",
+       "oops": "assets/characters/guide/oops.png"
+     },
+     "turnaround": "/assets/characters/guide/turnaround.png"
+   }
